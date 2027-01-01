@@ -1,0 +1,4 @@
+{
+  "description": "Packs de texturas marcados como compatibles con Minecraft 26.4.1.",
+  "changelog": "Los packs de texturas ya no salen en rojo en 26.4.1 (solo cambia su pack.mcmeta). Redstone Tweaks pasa a 2.5.7, su versión para 26.4."
+}
