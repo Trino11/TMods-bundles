@@ -1,0 +1,10 @@
+{
+  "description": "Todo para Fabric 26.4.1. IMPORTANTE: en Editar perfil, cambia la versión del juego a 26.4.1 e instala Fabric.",
+  "versions": {
+    "mods": "4.0",
+    "schematics": "3.6.1",
+    "resourcepacks": "3.4.1",
+    "configs": "3.4.1",
+    "shaderpacks": "3.4.1"
+  }
+}

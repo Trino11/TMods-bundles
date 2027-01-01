@@ -1,0 +1,4 @@
+{
+  "description": "Mods para Minecraft 26.4.1. IMPORTANTE: en Editar perfil, cambia la versión del juego a 26.4.1 e instala Fabric.",
+  "changelog": "Todos los mods actualizados a 26.4.1. CitFancy se cambia por CIT Resewn Continuation (beta) para las texturas CIT. Se quita Fabric Tailor hasta que tenga versión para 26.4. WorldEdit pasa a 7.4.7-beta-01 (no hay versión estable para 26.4)."
+}
