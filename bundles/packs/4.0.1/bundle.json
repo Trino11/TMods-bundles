@@ -1,0 +1,10 @@
+{
+  "description": "Todo para Fabric 26.4.1. Los packs de texturas ya no salen en rojo.",
+  "versions": {
+    "mods": "4.0",
+    "schematics": "3.6.1",
+    "resourcepacks": "4.0",
+    "configs": "3.4.1",
+    "shaderpacks": "3.4.1"
+  }
+}
